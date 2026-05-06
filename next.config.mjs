@@ -1,12 +1,12 @@
 /** @type {import('next').NextConfig} */
-import { withSerwist } from "@serwist/next";
+import withSerwistInit from "@serwist/next";
 
 const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
 };
 
-const withSerwistConfig = withSerwist({
+const withSerwist = withSerwistInit({
   swSrc: "app/sw.ts",
   swDest: "public/sw.js",
   cacheOnFrontEndNav: true,
@@ -17,4 +17,4 @@ const withSerwistConfig = withSerwist({
   },
 });
 
-export default withSerwistConfig(nextConfig);
+export default withSerwist(nextConfig);
