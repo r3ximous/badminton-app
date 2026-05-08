@@ -39,3 +39,6 @@ public/sw.js.map
 *.swp
 *.swo
 *~
+
+#roadmap
+roadmap.md
